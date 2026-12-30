@@ -34,5 +34,12 @@ export default function Button({
       )}
     </>
   )
+
+  if (to) {
+    <Link to={to} className={className}>
+      {content}
+    </Link>
+  }
+
   return <button type='button' className={className}>{content}</button>
 }
