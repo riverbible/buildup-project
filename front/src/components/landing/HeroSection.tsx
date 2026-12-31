@@ -9,7 +9,7 @@ export default function HeroSection() {
     <section className="hero">
       <div className="container hero__text">
         <Sticker name="sun" size={64} className="hero__sun" />
-        <Sticker name="spark" size={64} className="hero__sun" />
+        <Sticker name="spark" size={64} className="hero__spark" />
         <h1 className="hero__title">
           하루 한 장으로 쌓이는
           <br />

@@ -6,6 +6,11 @@
   background-image:
     linear-gradient(var(--color-line) 1px, transparent 1px),
     linear-gradient(90deg, var(--color-line) 1px, transparent 1px);
+  /*     
+        background-image:
+        repeating-linear-gradient(45deg, var(--color-line) 0 1px, transparent 1px 60px),
+        repeating-linear-gradient(-45deg, var(--color-line) 0 1px, transparent 1px 60px);
+ */
   background-size: 44px 44px;
 }
 
@@ -38,4 +43,51 @@
   height: 14px;
   border-radius: 50%;
   background: var(--color-primary);
+}
+
+.hero__memo {
+  position: absolute;
+  top: 104px;
+  left: calc(50% + 250px);
+  display: flex;
+  align-items: flex-end;
+}
+
+.hero__memo .sticker {
+  margin-bottom: -28px;
+}
+
+/* 스티커 위치 (가운데 기준) */
+.hero__sun {
+  position: absolute;
+  top: 0;
+  left: calc(50% - 550px);
+}
+
+.hero__spark {
+  position: absolute;
+  top: -12px;
+  left: calc(50% + 330px);
+}
+
+.hero__desc {
+  margin-top: 28px;
+  font-size: 20px;
+  color: var(--color-text-sub);
+}
+
+.hero__buttons {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  margin-top: 36px;
+}
+
+.hero__caption {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 28px;
+  font-size: 13px;
+  color: var(--color-text-weak);
 }
