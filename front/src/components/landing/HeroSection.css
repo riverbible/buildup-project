@@ -1,0 +1,41 @@
+.hero {
+  overflow-x: clip;
+  /* 걸친 스티커 때문에 가로 스크롤 생기지 않게 */
+  padding: 110px 0 140px;
+  background-color: #fbfcff;
+  background-image:
+    linear-gradient(var(--color-line) 1px, transparent 1px),
+    linear-gradient(90deg, var(--color-line) 1px, transparent 1px);
+  background-size: 44px 44px;
+}
+
+.hero__text {
+  position: relative;
+  text-align: center;
+}
+
+.hero__title {
+  font-size: 56px;
+  font-weight: 500;
+  line-height: 1.6;
+  letter-spacing: -1px;
+}
+
+.hero__pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 28px 0 24px;
+  border-radius: 999px;
+  background: var(--color-primary-soft);
+  color: var(--color-primary-deep);
+  font-weight: 800;
+}
+
+.hero__pill::before {
+  content: '';
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--color-primary);
+}
